@@ -7,33 +7,14 @@ export default function Document() {
         <meta charSet="utf-8" />
 
         {/* pwa manifest */}
-        <link rel="manifest" href="/manifest.json" />
+        <link rel="manifest" href="/assets/site.webmanifest" />
 
         {/* favicons */}
-        <link rel="icon" type="image/svg+xml" href="/icons/icon.svg"></link>
-        <link rel="apple-touch-icon" href="/icons/favicon-32x32.png"></link>
-        <link href="/icons/favicon-32x32.png" rel="icon" type="image/png" sizes="32x32" />
-
-        {/* <!-- Facebook Meta Tags --> */}
-        <meta property="og:url" content="https://dailytyping.app" />
-        <meta property="og:type" content="website" />
-        <meta property="og:title" content="dailytyping" />
-        <meta
-          property="og:description"
-          content="Fast and Minimal Typing App - Improve your typing speed."
-        />
-        <meta property="og:image" content="https://dailytyping.app/og.png" />
-
-        {/* <!-- X Meta Tags --> */}
-        <meta name="x:card" content="summary_large_image" />
-        <meta property="x:domain" content="dailytyping.app" />
-        <meta property="x:url" content="https://dailytyping.app" />
-        <meta name="x:title" content="dailytyping" />
-        <meta
-          name="x:description"
-          content="Fast and Minimal Typing App - Improve your typing speed."
-        />
-        <meta name="x:image" content="https://dailytyping.app/og.png" />
+        <link rel="icon" type="image/svg+xml" href="/assets/icon.svg" />
+        <link rel="shortcut icon" href="/assets/favicon.ico" />
+        <link rel="apple-touch-icon" href="/assets/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48x48.png" />
 
         {/* Critical Font CSS  */}
         <style
