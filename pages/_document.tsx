@@ -5,6 +5,7 @@ export default function Document() {
     <Html lang="en">
       <Head>
         <meta charSet="utf-8" />
+        <meta name="google-site-verification" content="98UiNrsSGMMB09tJnkM-3svi1xjIyQk5UE-ATgKz-D0" />
 
         {/* pwa manifest */}
         <link rel="manifest" href="/assets/site.webmanifest" />
